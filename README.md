@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Infinite Audience, built by NO FAIT, is a customer-intelligence platform for identity resolution, consumer data enrichment, audience building and activation. Its REST API (api.infiniteaudience.ai) covers discovery counts, segments, audiences, campaigns, deliveries, file and micro-batch matching, webhooks and billing, and it also exposes a remote OAuth-protected MCP server and an A2A agent.
+Infinite Audience provides an AI-native platform for identity resolution, data enrichment, audience building, and activation. Its REST APIs enable discovery counts, segment creation, audience management, campaign delivery, file and micro‑batch matching, webhook integration, and billing. The service also includes a remote Model Context Protocol (MCP) server for agents and an Agent‑to‑Agent (A2A) protocol for task automation.
 
 **Areas:** Company · Identity Resolution · Data Enrichment · Audiences · Marketing · MCP · A2A
 
@@ -72,7 +72,7 @@ Infinite Audience, built by NO FAIT, is a customer-intelligence platform for ide
 
 Everything profiled for Infinite Audience is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/infiniteaudience-ai/](https://apis.io/providers/infiniteaudience-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (18)
+### APIs (22)
 
 - [Infinite Audience MCP Server](https://apis.io/apis/infiniteaudience-ai/infinite-audience-mcp/) — Remote, OAuth-protected Model Context Protocol server for exploring signals, building segments and running approved workflows from an assistant.
 - [Infinite Audience A2A API](https://apis.io/apis/infiniteaudience-ai/infiniteaudience-ai-a2a-api/) — Agent-to-Agent task protocol
@@ -92,6 +92,10 @@ Everything profiled for Infinite Audience is published on APIs.io rather than in
 - [Infinite Audience Triggers API](https://apis.io/apis/infiniteaudience-ai/infiniteaudience-ai-triggers-api/) — Durable, per-event-filtered webhook-trigger subscriptions (e.g. one per Zap) — distinct from the single implicit URL configured under the Webhooks tag /…
 - [Infinite Audience Webhooks API](https://apis.io/apis/infiniteaudience-ai/infiniteaudience-ai-webhooks-api/) — **Outbound webhook notifications** — the platform POSTs to your endpoint when async operations finish. **Events fired:** | Event | Trigger | |---|---| |…
 - [Infinite Audience Workflows API](https://apis.io/apis/infiniteaudience-ai/infiniteaudience-ai-workflows-api/) — Monitor async audience pipeline progress (similarity and propensity subtypes). Poll GET /v1/workflows/{workflow_run_id} or respond to HITL gates via POST…
+- [Infinite Audience A2A API](https://apis.io/apis/infiniteaudience-ai/infiniteaudience-ai-a2a-api/) — Agent-to-Agent task protocol
+- [Infinite Audience Account API](https://apis.io/apis/infiniteaudience-ai/infiniteaudience-ai-account-api/) — Balance, top-up, and subscription management
+- [Infinite Audience Audiences API](https://apis.io/apis/infiniteaudience-ai/infiniteaudience-ai-audiences-api/) — Build, store, and manage named audience definitions
+- [Infinite Audience Auth API](https://apis.io/apis/infiniteaudience-ai/infiniteaudience-ai-auth-api/) — Token exchange
 
 ### Published properties
 
@@ -113,18 +117,38 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Infiniteaudience Ai Agentic Access](https://apis.io/agentic-access/infiniteaudience-ai/infiniteaudience-ai-agentic-access/)
+- [Infinite Audience Agentic Access](https://apis.io/agentic-access/infiniteaudience-ai/infiniteaudience-ai-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (34)
 
 The data models the API reads and writes.
 
 - [AudienceObject](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-audience-object/)
 - [AudienceRefreshResult](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-audience-refresh-result/)
 - [Campaign](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-campaign/)
+- [ContinuousPurchaseControlCommand](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-continuous-purchase-control-command/)
+- [ContinuousPurchaseControlRead](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-continuous-purchase-control-read/)
+- [DeliveryConfig](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-delivery-config/)
 - [DeliveryObject](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-delivery-object/)
+- [DiscoveryInput](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-discovery-input/)
+- [DistributionBucket](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-distribution-bucket/)
 - [FileMatchJob](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-file-match-job/)
-- [SegmentObject](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-segment-object/)
+- [Filter](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-filter/)
+- [FilterGroup](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-filter-group/)
+- [IntegrationMatchCollection](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-integration-match-collection/)
+- [IntegrationMaterialization](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-integration-materialization/)
+- [IntegrationMaterializationPreviewResponse](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-integration-materialization-preview-response/)
+- [IntegrationMaterializationRequest](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-integration-materialization-request/)
+- [IntegrationRun](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-integration-run/)
+- [IntegrationRunListResponse](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-integration-run-list-response/)
+- [MonthlyRenewalAuthorization](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-monthly-renewal-authorization/)
+- [MonthlyRenewalControlCommand](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-monthly-renewal-control-command/)
+- [MonthlyRenewalControlRead](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-monthly-renewal-control-read/)
+- [MonthlyRenewalControlResult](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-monthly-renewal-control-result/)
+- [NotifiableEventType](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-notifiable-event-type/)
+- [NotificationPreferences](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-notification-preferences/)
+- [NotificationPreferencesResponse](https://apis.io/schemas/infiniteaudience-ai/infiniteaudience-ai-notification-preferences-response/)
+- …and 9 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -142,20 +166,32 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Infiniteaudience Ai Authentication](https://apis.io/security/infiniteaudience-ai/infiniteaudience-ai-authentication/)
-- [Infiniteaudience Ai Domain Security](https://apis.io/security/infiniteaudience-ai/infiniteaudience-ai-domain-security/)
+- [Infinite Audience Authentication](https://apis.io/security/infiniteaudience-ai/infiniteaudience-ai-authentication/)
+- [Infinite Audience Domain Security](https://apis.io/security/infiniteaudience-ai/infiniteaudience-ai-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Infinite Audience Scopes](https://apis.io/scopes/infiniteaudience-ai/infiniteaudience-ai-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Infiniteaudience Ai Plans Pricing](https://apis.io/plans/infiniteaudience-ai/infiniteaudience-ai-plans-pricing/)
+- [Infinite Audience Plans Pricing](https://apis.io/plans/infiniteaudience-ai/infiniteaudience-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Infiniteaudience Ai Rate Limits](https://apis.io/rate-limits/infiniteaudience-ai/infiniteaudience-ai-rate-limits/)
+- [Infinite Audience Rate Limits](https://apis.io/rate-limits/infiniteaudience-ai/infiniteaudience-ai-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Infinite Audience Finops](https://apis.io/finops/infiniteaudience-ai/infiniteaudience-ai-finops/)
 
 ## Where to find this API
 
@@ -165,6 +201,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.infiniteaudience.ai/agents/a2a/)
 - [Getting started](https://dev.infiniteaudience.ai/surfaces/activation)
 - [API reference](https://docs.infiniteaudience.ai/api/)
+- [Support](https://infiniteaudience.ai/contact)
+- [Blog](https://docs.infiniteaudience.ai/api/)
 - [GitHub](https://github.com/no-fait)
 - [Status](https://status.infiniteaudience.ai/)
 
